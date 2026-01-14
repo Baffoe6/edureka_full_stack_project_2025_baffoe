@@ -1,0 +1,152 @@
+.menu-modal {
+  max-width: 900px;
+}
+
+.modal-subtitle {
+  font-size: 14px;
+  color: #696969;
+  margin-top: 4px;
+}
+
+.menu-category {
+  margin-bottom: 32px;
+}
+
+.category-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+.menu-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 16px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+  background: #efefef;
+}
+
+.menu-item-info {
+  flex: 1;
+}
+
+.menu-item-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.veg-indicator {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.menu-item-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c1c1c;
+}
+
+.menu-item-description {
+  font-size: 14px;
+  color: #696969;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.menu-item-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e23744;
+}
+
+.menu-item-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.quantity-badge {
+  background: #e23744;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.btn-add {
+  background: white;
+  color: #e23744;
+  border: 2px solid #e23744;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.btn-add:hover:not(:disabled) {
+  background: #e23744;
+  color: white;
+}
+
+.btn-add:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.modal-footer {
+  padding: 20px 24px;
+  border-top: 1px solid #e8e8e8;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  bottom: 0;
+  background: white;
+}
+
+.modal-footer button {
+  flex: 1;
+  max-width: 250px;
+}
+
+@media (max-width: 768px) {
+  .menu-item {
+    flex-direction: column;
+  }
+
+  .menu-item-actions {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .modal-footer {
+    flex-direction: column;
+  }
+
+  .modal-footer button {
+    max-width: 100%;
+  }
+}

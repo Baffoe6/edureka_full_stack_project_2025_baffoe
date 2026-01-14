@@ -1,0 +1,89 @@
+.payment-modal {
+  max-width: 600px;
+}
+
+.payment-summary {
+  background: linear-gradient(135deg, #e23744 0%, #c72a36 100%);
+  color: white;
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.payment-summary h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.card-type-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.radio-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #e8e8e8;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.radio-card:hover {
+  border-color: #e23744;
+  background: #fff3f3;
+}
+
+.radio-card input:checked + span {
+  font-weight: 700;
+}
+
+.radio-card input:checked ~ * {
+  color: #e23744;
+}
+
+.radio-card input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.form-group select {
+  padding: 12px 16px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #1c1c1c;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.form-group select:focus {
+  border-color: #e23744;
+}
+
+.security-note {
+  background: #f8f8f8;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.security-note p {
+  font-size: 14px;
+  color: #696969;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .card-type-selector {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,135 @@
+.order-summary-modal {
+  max-width: 600px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 60px 20px;
+  color: #696969;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c1c1c;
+  margin-bottom: 4px;
+}
+
+.item-price {
+  font-size: 14px;
+  color: #696969;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+}
+
+.qty-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e23744;
+  color: white;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.qty-btn:hover {
+  background: #c72a36;
+}
+
+.qty-display {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c1c1c;
+  min-width: 24px;
+  text-align: center;
+}
+
+.item-total {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1c1c1c;
+  min-width: 80px;
+  text-align: right;
+}
+
+.order-calculation {
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 15px;
+  color: #1c1c1c;
+}
+
+.calc-row:not(:last-child) {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.calc-row.total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e23744;
+  margin-top: 8px;
+  padding-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .item-total {
+    min-width: auto;
+  }
+}
